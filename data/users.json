@@ -4,5 +4,11 @@
     "username": "demo_admin",
     "password_hash": "scrypt:32768:8:1$2PUJ7GVJflvHAgjo$07b7cab4d36fec25ce217a93ea6d856f527e8087cdab11f33b661fc9528d23953227f2c205bf26e7103704c36bf2a472c4824b5609f144dd5d49d6cc32776b44",
     "role": "user"
+  },
+  {
+    "id": "1763862c-66f2-44cf-8ddc-1307a1c5c25c",
+    "username": "krithi",
+    "password_hash": "scrypt:32768:8:1$cjIwtH0tuYW1TCa0$d72d638ce5ed304b665831cf52a6ec089857ff90153ee6f9b932ffb0c2d78350abcebd999bb7c6eb7af1d249593ef97df8e972dc128d2e295e5d7202ef5419b0",
+    "role": "admin"
   }
 ]

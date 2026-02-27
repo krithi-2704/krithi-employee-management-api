@@ -1,27 +1,16 @@
-{
-  "employees": [
-    {
-      "EmployeeID": 1,
-      "FirstName": "Krithi",
-      "LastName": "Dev",
-      "Gender": "Female",
-      "DateOfBirth": "2000-01-01"
-    }
-  ],
-  "departments": [
-    {
-      "DepartmentID": 101,
-      "DepartmentName": "IT",
-      "Location": "New York"
-    }
-  ],
-  "salaries": [
-    {
-      "SalaryID": 501,
-      "EmployeeID": 1,
-      "BasicSalary": 50000,
-      "Bonus": 5000,
-      "Allowances": 2000
-    }
-  ]
-}
+[
+  {
+    "id": "EMP-101",
+    "first_name": "Krithi",
+    "last_name": "Dev",
+    "email": "k.dev@company.com",
+    "course": "Engineering Department"
+  },
+  {
+    "id": "EMP-102",
+    "first_name": "Jane",
+    "last_name": "Smith",
+    "email": "j.smith@company.com",
+    "course": "Human Resources"
+  }
+]
